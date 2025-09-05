@@ -1,4 +1,3 @@
-// lib/views/user_details_view.dart
 import 'package:ahmed_yasir_binate_digital_task/controllers/auth_controller.dart';
 import 'package:ahmed_yasir_binate_digital_task/models/user_model.dart';
 import 'package:flutter/material.dart';
